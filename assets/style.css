@@ -1,0 +1,94 @@
+@font-face {
+    font-family: 'BrunoAceSC-Regular';
+    src: url('../fonts/Bruno_Ace_SC/BrunoAceSC-Regular.ttf') format('truetype');
+
+  }
+
+body {
+    margin: 0;
+    width: 100%;
+    font-family: 'BrunoAceSC-Regular', sans-serif;
+    font-size: 1em;
+}
+
+
+/* Style the video */
+#bg-video {
+    position: fixed;      /* stays fixed in place */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;    /* makes video cover area like background-size: cover */
+    z-index: -1;          /* send it behind other content */
+  }
+
+  /* Foreground content */
+
+  .wrapper {
+    position: relative;
+    z-index: 1;
+    
+    color: black;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical center */
+    align-items: center;  
+    text-align: center;
+  }
+
+  .bgr {
+    background-color: azure;
+    padding: 25px;
+    border-radius: 5px;
+    opacity: 0.9;
+    width: 60%;
+  }
+
+  .welcome h1 {
+    font-size: 3em;
+  }
+
+  .red-marker {
+    color: red;
+    font-size: 1.8em;
+  }
+
+  .sign-up {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* vertical center */
+    align-items: center;  
+
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+  }
+
+  form button, form input {
+    padding: 10px;
+    margin: 5px 0;
+    border-radius: 5px;
+  }
+
+  form input {
+    text-align: center;
+  }
+
+  form button {
+    margin-top: 25px;
+    background-color: cadetblue;
+    font-size: 1.3em;
+    font-weight: bold;
+  }
+
+  form button:hover {
+    cursor: pointer;
+    transform: scale(1.1);
+  }

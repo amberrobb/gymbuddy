@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="../assets/style.css" type="text/css">
+
+</head>
+<body>
+    <div class="wrapper">
+        <h1>Welcome, <%= admin %>!</h1>
+        <h2>Collected Emails</h2>
+        <table border="1" cellpadding="5">
+          <tr><th>ID</th><th>Email</th><th>Date</th><th>Actions</th></tr>
+          <% emails.forEach(email => { %>
+            <tr>
+              <td><%= email.id %></td>
+              <td><%= email.email %></td>
+              <td><%= email.created_at %></td>
+              <td>
+                <a href="/edit/<%= email.id %>">Edit</a> | 
+                <a href="/delete/<%= email.id %>" onclick="return confirm('Are you sure?')">Delete</a>
+              </td>
+            </tr>
+          <% }) %>
+        </table>
+        <p><a href="/logout">Logout</a></p>
+    </div>
+
+</body>
+</html>
